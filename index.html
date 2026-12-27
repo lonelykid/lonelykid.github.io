@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ЕГЭ по информатике 2027 — приложение для Android</title>
+<meta name="description" content="Тренажёр для подготовки к ЕГЭ по информатике: теория по 27 заданиям, 632 авторские задачи, Python в телефоне и пробный экзамен.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Manrope;src:url(manrope.ttf);font-weight:200 800;font-display:swap}
+@font-face{font-family:JBMono;src:url(jetbrains_mono.ttf);font-weight:100 800;font-display:swap}
+:root{color-scheme:light dark;--bg:#f7f7f8;--card:#fff;--text:#16161a;--soft:#6e6e78;--line:#e2e2e7;--btn:#16161a;--onbtn:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#111114;--card:#1b1b20;--text:#f2f2f5;--soft:#9d9da8;--line:#32323a;--btn:#f2f2f5;--onbtn:#16161a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.55 Manrope,system-ui,sans-serif}
+main,footer{max-width:960px;margin:0 auto;padding-inline:24px}
+main{padding-block:72px 56px}
+.top{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.logo{width:72px;display:block;margin-bottom:28px}
+h1{font-size:clamp(34px,5.4vw,50px);line-height:1.1;letter-spacing:-.025em;font-weight:700;margin:0 0 18px;text-wrap:balance}
+.lead{color:var(--soft);margin:0 0 30px;font-size:18px;max-width:34em}
+.btn{display:inline-block;background:var(--btn);color:var(--onbtn);text-decoration:none;font-weight:600;padding:15px 26px;border-radius:14px}
+.btn:hover{opacity:.88}
+a:focus-visible{outline:3px solid #2f6fed;outline-offset:3px;border-radius:14px}
+.code{background:#16161a;color:#f2f2f5;border-radius:22px;padding:26px 26px 22px;min-width:0}
+.code pre{font:400 14px/1.75 JBMono,monospace;margin:0;overflow-x:auto}
+.code .out{border-top:1px solid #32323a;margin-top:18px;padding-top:14px;color:#9d9da8;font:400 14px/1.5 JBMono,monospace}
+.code b{color:#8ab4ff;font-weight:400}.code i{color:#7fce9f;font-style:normal}
+dl{margin:72px 0 0;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:15em 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600}dd{margin:0;color:var(--soft)}
+footer{padding-block:0 56px;color:var(--soft);font-size:15px}
+footer p{margin:0 0 14px;max-width:46em}
+footer a{color:var(--text);margin-right:22px;text-underline-offset:3px}
+@media(max-width:760px){main{padding-block:44px 40px}.top{grid-template-columns:minmax(0,1fr);gap:36px}dl{margin-top:44px}dl div{grid-template-columns:1fr;gap:4px}.btn{display:block;text-align:center}}
+</style>
+</head>
+<body>
+<main>
+  <section class="top">
+    <div>
+      <img class="logo" src="icon.svg" alt="">
+      <h1>ЕГЭ по информатике 2027</h1>
+      <p class="lead">Приложение для Android: теория, задачи с разбором и Python, который запускается прямо в телефоне.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=ru.lonelykid.egeinfo">Открыть в Google Play</a>
+    </div>
+    <div class="code" role="img" aria-label="Пример программы на Python и результат её запуска">
+<pre><b>def</b> f(n):
+    <b>if</b> n &lt; 3:
+        <b>return</b> n
+    <b>return</b> f(n - 1) + f(n - 2)
+
+<b>print</b>(f(<i>10</i>))</pre>
+      <div class="out">89</div>
+    </div>
+  </section>
+  <dl>
+    <div><dt>Все 27 заданий</dt><dd>Теория по каждому номеру: что спрашивают, как решать и где чаще ошибаются.</dd></div>
+    <div><dt>632 авторские задачи</dt><dd>С файлами, подсказками по шагам и подробным разбором кода.</dd></div>
+    <div><dt>Пробный экзамен</dt><dd>27 заданий за 3 часа 55 минут, в конце примерный тестовый балл.</dd></div>
+    <div><dt>Работа над ошибками</dt><dd>Неверные ответы собираются отдельно, а темы возвращаются на повторение.</dd></div>
+  </dl>
+</main>
+<footer>
+  <p>Неофициальное приложение. Разработчик — частное лицо и не связан с государственными органами. Приложение бесплатное, в нём есть реклама.</p>
+  <a href="https://sites.google.com/view/ege-info-eazy">Политика конфиденциальности</a>
+  <a href="https://t.me/lonkid1">Написать разработчику</a>
+</footer>
+</body>
+</html>
